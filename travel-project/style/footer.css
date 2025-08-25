@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  background-color: #2d2d2d;
+  color: #fff;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 40px 20px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+  margin: 20px;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.inquiry-button {
+  margin-top: 10px;
+  background-color: #1679c0;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #0a5f67;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.payment-affiliates {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.payments, .associations {
+  margin: 20px;
+  text-align: center;
+}
+
+.payments img, .associations img {
+  height: 40px;
+  margin: 0 10px;
+}
+
+.associations img {
+  height: 60px;
+}
+
+.footer-bottom p {
+  margin: 5px 0;
+}

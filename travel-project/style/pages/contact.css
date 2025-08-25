@@ -1,0 +1,131 @@
+/* contact container  and form */
+.contact-container {
+  max-width: 400px;
+  max-height: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #f7f9fc;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+.contact-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-container label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.contact-container input[type="text"],
+.contact-container input[type="email"],
+.contact-container textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  resize: vertical; /* Allow vertical resize on textarea */
+  transition: border-color 0.3s ease;
+}
+
+.contact-container input[type="text"]:focus,
+.contact-container input[type="email"]:focus,
+.contact-container textarea:focus {
+  outline: none;
+  border-color: #0a5f67;
+  box-shadow: 0 0 5px #0a5f67aa;
+}
+
+.contact-container textarea {
+  min-height: 100px;
+}
+
+.contact-container input[type="submit"] {
+  background-color: #0a5f67;
+  color: white;
+  padding: 12px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-container input[type="submit"]:hover {
+  background-color: dodgerblue;
+}
+.popup {
+  position: absolute;
+  top: -50px; /* adjust as needed */
+  left: 0;
+  right: 0;
+  height: 40px;
+  background-color: #0a5f67;
+  color: white;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  text-align: center;
+  line-height: 40px;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  animation: slideIn 1s linear;
+}
+.popup.active {
+  display: block;
+}
+h1 {
+  text-align: center;
+}
+
+.message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+}
+/* contact information and map */
+.contact-infomation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.contact-infomation .map {
+  width: 300px;
+  height: 300px;
+}
+.faq-section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.faq {
+  margin-bottom: 1.5rem;
+}
+
+.faq h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.faq p {
+  margin: 0;
+  color: #555;
+}
